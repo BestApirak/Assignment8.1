@@ -1,6 +1,10 @@
+import "./Header.css";
 function Header(){
     return(
-        <h1>My app</h1>
+        <nav>
+        <h1>My Application</h1>
+        <button>Light/Dark</button>
+        </nav>
     )
 }
 export default Header
