@@ -1,37 +1,68 @@
-.App{
-  text-align: center;
-  padding: 0px 10px;
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
 }
-main{
-  max-width: 1200px;
-  min-width: 90vh;
-  margin: auto;
-  padding: 10px;
-  border: 1px solid #000;
+
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  padding: 40px;
 }
-.container{
+
+.container {
   max-width: 800px;
-  margin: 20px auto;
-  padding: 20px;
-  border: 1px solid #d7d7d7;
-  border-radius: 5px;
+  margin: auto;
 }
-.Header{
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+.form-row {
   display: flex;
-  justify-content: space-between;
-  margin: 20px 10px; 
+  gap: 10px;
+  flex-wrap: wrap;
 }
-li{
-  list-style-type: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-shadow: rgba(0,0,0,0.16)0px 1px 4px;
-  margin: 20px 5px;
-  padding: 15px;
-  border-radius: 5px;
-  font-size: 20px;
+
+input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  font-size: 15px;
+  transition: 0.2s;
 }
-button{
-  margin-left: 5px;
+
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.btn.primary {
+  background: #4f46e5;
 }
